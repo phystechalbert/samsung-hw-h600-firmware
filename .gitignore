@@ -1,0 +1,4 @@
+tools/.perenio.key
+.hw-h600-manifest
+__pycache__/
+*.pyc
